@@ -1,2 +1,4 @@
-*.pem -crlf
-**/testdata/** -text -diff
+* text=auto eol=lf
+*.png binary
+*.exe binary
+*.dll binary
